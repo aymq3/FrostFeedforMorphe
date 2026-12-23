@@ -1,5 +1,8 @@
 # FrostFeed for Morphe
 
+> [!WARNING]
+> **Status (December 2026): Currently non-functional.** The **Archive profile view (FrostFeed)** patch no longer functions correctly because its sole upstream data source, [Arctic Shift](https://arctic-shift.photon-reddit.com) (an independent open-source project, not affiliated with Reddit), is currently offline and returning HTTP 500 (`Technical difficulties`). See [ArthurHeitmann/arctic_shift#99](https://github.com/ArthurHeitmann/arctic_shift/issues/99) for updates. The other bundled Adobo patches are unaffected.
+
 [![GitHub Workflow Status (with event)](https://img.shields.io/github/actions/workflow/status/xarv0/FrostFeedforMorphe/release.yml)][gh-actions]
 [![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)][gpl-3.0]
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
