@@ -17,10 +17,10 @@ patches {
         name = "FrostFeed for Morphe"
         description = "Morphe patches for Reddit adding FrostFeed (native Archive profile view via Arctic Shift) " +
             "on top of Adobo's ad, tracker, and telemetry removal patches."
-        source = "git@github.com:xarv0/FrostFeedforMorphe.git"
-        author = "xarv0"
-        contact = "https://github.com/xarv0/FrostFeedforMorphe/issues"
-        website = "https://github.com/xarv0/FrostFeedforMorphe"
+        source = "git@github.com:aymq3/FrostFeedforMorphe.git"
+        author = "aymq3"
+        contact = "https://github.com/aymq3/FrostFeedforMorphe/issues"
+        website = "https://github.com/aymq3/FrostFeedforMorphe"
         license = "GNU General Public License v3.0"
     }
 }

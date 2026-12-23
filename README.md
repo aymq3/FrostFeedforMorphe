@@ -3,13 +3,13 @@
 > [!WARNING]
 > **Status (December 2026): Currently non-functional.** The **Archive profile view (FrostFeed)** patch no longer functions correctly because its sole upstream data source, [Arctic Shift](https://arctic-shift.photon-reddit.com) (an independent open-source project, not affiliated with Reddit), is currently offline and returning HTTP 500 (`Technical difficulties`). See [ArthurHeitmann/arctic_shift#99](https://github.com/ArthurHeitmann/arctic_shift/issues/99) for updates. The other bundled Adobo patches are unaffected.
 
-[![GitHub Workflow Status (with event)](https://img.shields.io/github/actions/workflow/status/xarv0/FrostFeedforMorphe/release.yml)][gh-actions]
+[![GitHub Workflow Status (with event)](https://img.shields.io/github/actions/workflow/status/aymq3/FrostFeedforMorphe/release.yml)][gh-actions]
 [![GPLv3 License](https://img.shields.io/badge/License-GPL%20v3-yellow.svg)][gpl-3.0]
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 
-Morphe patches for the official Reddit Android app (`com.reddit.frontpage`) that port [**FrostFeed**](https://github.com/xarv0/FrostFeed) — a native **Archive** profile viewer powered by the public [Arctic Shift](https://arctic-shift.photon-reddit.com) API — built on top of [**Adobo**](https://github.com/jkennethcarino/adobo)'s ad, tracker, and telemetry removal patches.
+Morphe patches for the official Reddit Android app (`com.reddit.frontpage`) that port [**FrostFeed**](https://github.com/aymq3/FrostFeed) — a native **Archive** profile viewer powered by the public [Arctic Shift](https://arctic-shift.photon-reddit.com) API — built on top of [**Adobo**](https://github.com/jkennethcarino/adobo)'s ad, tracker, and telemetry removal patches.
 
-<a href="https://morphe.software/add-source?github=xarv0/FrostFeedforMorphe">
+<a href="https://morphe.software/add-source?github=aymq3/FrostFeedforMorphe">
   <img src=".github/assets/add-to-morphe.svg" alt="Add to Morphe" height="48" />
 </a>
 
@@ -17,7 +17,7 @@ Morphe patches for the official Reddit Android app (`com.reddit.frontpage`) that
 
 Tap here on Android with **Morphe Manager** installed to add this patch source automatically:
 
-👉 **[Add FrostFeed for Morphe to Morphe Manager](https://morphe.software/add-source?github=xarv0/FrostFeedforMorphe)**
+👉 **[Add FrostFeed for Morphe to Morphe Manager](https://morphe.software/add-source?github=aymq3/FrostFeedforMorphe)**
 
 ## FrostFeed Features (`Archive profile view (FrostFeed)`)
 
@@ -35,7 +35,7 @@ Tap here on Android with **Morphe Manager** installed to add this patch source a
 ## Patches
 
 <!-- PATCHES_START -->
-> **[v1.0.0](https://github.com/xarv0/FrostFeedforMorphe/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**56 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+> **[v1.0.0](https://github.com/aymq3/FrostFeedforMorphe/releases/tag/v1.0.0)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`main`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**56 patches** across **4 apps**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
 
 | App | Package name | Supported versions | Patches |
 |---|---|---|---|
@@ -54,7 +54,7 @@ You'll need [Morphe Manager](https://github.com/MorpheApp/morphe-manager) or [Mo
 
 #### Option A: One-click import
 
-Tap **[this link](https://morphe.software/add-source?github=xarv0/FrostFeedforMorphe)** to import **FrostFeed for Morphe** directly into Morphe Manager.
+Tap **[this link](https://morphe.software/add-source?github=aymq3/FrostFeedforMorphe)** to import **FrostFeed for Morphe** directly into Morphe Manager.
 
 #### Option B: Manual import
 
@@ -62,15 +62,15 @@ Tap **[this link](https://morphe.software/add-source?github=xarv0/FrostFeedforMo
 2. Switch to the **Sources** tab, then tap the **+** icon in the top-right corner.
 3. Paste the following into the _Source URL_ field:
    ```
-   https://github.com/xarv0/FrostFeedforMorphe
+   https://github.com/aymq3/FrostFeedforMorphe
    ```
 4. Tap **Add** to import this patch source.
 
 ## Credits & License
 
-- **FrostFeed** by [xarv0](https://github.com/xarv0/FrostFeed)
+- **FrostFeed** by [aymq3](https://github.com/aymq3/FrostFeed)
 - Base ad/tracker-removal patches forked from [jkennethcarino/adobo](https://github.com/jkennethcarino/adobo)
 - Licensed under the **GNU General Public License v3.0** (see [LICENSE](LICENSE))
 
-[gh-actions]: https://github.com/xarv0/FrostFeedforMorphe/actions/workflows/release.yml
+[gh-actions]: https://github.com/aymq3/FrostFeedforMorphe/actions/workflows/release.yml
 [gpl-3.0]: https://www.gnu.org/licenses/gpl-3.0.en.html
